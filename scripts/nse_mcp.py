@@ -128,6 +128,7 @@ async def main() -> int:
         return 0
     except Exception as exc:
         print(f"NSE MCP error: {exc}", file=sys.stderr)
+        traceback.print_exc(file=sys.stderr)
         return 1
 
 
